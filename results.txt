@@ -1,0 +1,5 @@
+Computer Name: Leo-Surface
+Date of Test: 2025-11-24 13:20:45
+Bubble Sort Time: 5.138068 seconds
+Quick Sort Time: 0.013845 seconds
+
